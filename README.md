@@ -1,6 +1,6 @@
 # GlintGit
 
-**GlintGit** 是基于 ArkUI 的原生鸿蒙（HarmonyOS NEXT）GitHub 客户端。本仓库用于发布下载引导与收集问题反馈，不包含任何源代码。
+**GlintGit** —— 发现开源微光 · 轻快纯粹的 GitHub 阅读器（HarmonyOS NEXT 原生体验）。本仓库用于发布下载引导与收集问题反馈，不包含任何源代码。
 
 ## 下载安装
 
