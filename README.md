@@ -1,10 +1,8 @@
 # GlintGit
 
-**GlintGit** —— 发现开源微光 · 轻快纯粹的 GitHub 阅读器（HarmonyOS NEXT 原生体验）。本仓库用于发布下载引导与收集问题反馈，不包含任何源代码。
+**GlintGit** —— 发现开源微光 · 轻快纯粹的 GitHub 阅读器（HarmonyOS NEXT 原生体验）。本仓库用于发布安装包与下载引导，并收集问题反馈，不包含任何源代码。
 
 ## 下载安装
-
-> 说明：目前**不再通过 GitHub Releases 提供安装包下载**，请统一通过以下官方渠道获取与更新最新版本。
 
 ### 方式一：华为应用市场下载（推荐）
 打开 **华为应用市场（AppGallery）**，搜索 **`GlintGit`** 即可下载安装。
@@ -16,9 +14,15 @@
 
 - [点击加入 GlintGit 邀测](https://appgallery.huawei.com/link/invite-test-wap?taskId=1f57d77b6a4c196fc02578fe05b82735&invitationCode=208Li9UoIlv)
 
+### 方式三：GitHub Releases 下载
+前往 [Releases](https://github.com/JIULEEE/GlintGit-Releases/releases) 可下载最新版本的签名 `.hap` 安装包，适合模拟器或已配置调试环境的设备通过 `hdc install` 部署；正式设备仍建议优先通过华为应用市场安装与更新。
+
+- 最新版本：[v1.2.0](https://github.com/JIULEEE/GlintGit-Releases/releases/tag/v1.2.0)
+- 安装包：`GlintGit-v1.2.0-b1020000-entry-signed.hap`
+
 ## 应用信息
 - **包名**：`com.glint.glintgit`
-- **当前版本**：`v1.1.1`
+- **当前版本**：`v1.2.0`（`versionCode: 1020000`）
 - **兼容系统**：HarmonyOS NEXT API 20+（目标 API 26）
 
 ## 反馈与交流
