@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlintGit Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #182230;
+      --muted: #5a6a7e;
+      --border: #e5eaf0;
+      --brand: #0a59f7;
+      --soft: #eaf1ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f17;
+        --card: #131a26;
+        --text: #eef4fc;
+        --muted: #98a9be;
+        --border: #243044;
+        --brand: #38bdf8;
+        --soft: rgba(56, 189, 248, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "HarmonyOS Sans", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 24px; }
+    .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .lang-switch { display: flex; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .lang-btn.active {
+      background: var(--soft);
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    h2 { font-size: 17px; margin-top: 24px; margin-bottom: 8px; }
+    p, li { font-size: 14.5px; color: var(--text); }
+    ul { padding-left: 20px; }
+    .note {
+      background: var(--soft);
+      border-left: 3px solid var(--brand);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      margin: 14px 0;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    code {
+      background: var(--soft);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1>GlintGit Privacy Policy</h1>
+        <div class="meta">Effective Date: December 29, 2026 · Version 1.3+ (Global Release)</div>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('zh-Hans', this)">简体中文</button>
+        <button class="lang-btn" onclick="setLang('zh-Hant', this)">繁體中文</button>
+      </div>
+    </div>
+
+    <div id="sec-en" class="lang-section active">
+      <div class="note">
+        <strong>Unofficial Client Notice:</strong> GlintGit is an independent, unofficial third-party client and is not affiliated with, endorsed by, or sponsored by GitHub, Inc. GlintGit operates <strong>no developer backend server</strong>, contains <strong>no ads</strong>, and integrates <strong>no third-party analytics or tracking SDKs</strong>.
+      </div>
+
+      <h2>1. Data Controller & Contact</h2>
+      <p>GlintGit is developed and maintained by an independent developer. For any privacy inquiry, GDPR/CCPA request, or support question, contact us at: <code>glintgit.support@gmail.com</code> (or via <a href="https://github.com/JIULEEE/GlintGit-Releases/issues">GitHub Issues</a>).</p>
+
+      <h2>2. What Data Stays Strictly on Your Device</h2>
+      <ul>
+        <li><strong>Credentials & Secrets:</strong> Your GitHub OAuth Token / Personal Access Token (PAT), optional BYOK translation API keys (OpenAI-compatible / DeepL / LibreTranslate), WebDAV password, and 2FA TOTP secrets are stored exclusively in HarmonyOS hardware-backed encrypted storage (<code>AssetStoreKit</code>). They are never transmitted to the GlintGit developer.</li>
+        <li><strong>Local Preferences & Reading State:</strong> Local bookmarks, release watch lists, browsing/search history, offline README/translation caches, and UI settings are stored locally on your device in HarmonyOS Preferences and RDB databases.</li>
+        <li><strong>Diagnostic Logs:</strong> Diagnostic logs are stored locally in the app sandbox (auto-redacted of tokens/keys) and are only exported when you manually choose to save them via the system file picker.</li>
+      </ul>
+
+      <h2>3. Direct Third-Party Connections Initiated by You</h2>
+      <p>Because GlintGit has no backend server, network requests are sent directly from your device to the external services you choose to interact with:</p>
+      <ul>
+        <li><strong>GitHub, Inc. (Official Direct):</strong> Repository browsing, search, sign-in (OAuth Device Flow / PAT), private repositories, and all write actions (Stars, Issues, PR comments) connect directly to official GitHub endpoints (<code>api.github.com</code>, <code>github.com</code>, <code>raw.githubusercontent.com</code>, <code>avatars.githubusercontent.com</code>). GitHub processes such data under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+        <li><strong>Translation Providers (User-Initiated Only):</strong> When you tap to translate text, only the selected repository text is sent directly to your selected provider: MyMemory Public API (default zero-key tier), or your self-configured BYOK provider (DeepL Official API, OpenAI-compatible API, or self-hosted LibreTranslate endpoint). Translation traffic never passes through GitHub mirrors.</li>
+        <li><strong>Optional User-Configured Endpoints:</strong> If you manually configure a custom HTTPS mirror for public static assets, a custom HTTPS trending JSON URL, or a WebDAV server for personal backup, your device connects directly to the URL you entered. GlintGit enforces strict isolation so GitHub credentials, OAuth flows, private repos, and write actions never route through any mirror.</li>
+      </ul>
+
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>GET_NETWORK_INFO</code>: Required to fetch public or authorized repository content and user-configured endpoints.</li>
+        <li><code>READ_PASTEBOARD</code> (optional / prompt-based): Used only to recognize a copied GitHub repository URL and ask whether you want to open it.</li>
+        <li><code>DETECT_GESTURE</code> (optional): Used solely on-device to adapt floating navigation rail side on large screens; no sensor data is stored or uploaded.</li>
+      </ul>
+
+      <h2>5. Your Rights (GDPR / CCPA) &amp; Data Deletion</h2>
+      <p>You remain in full control of your data at all times:</p>
+      <ul>
+        <li><strong>Sign Out &amp; Revoke Access:</strong> Sign out inside <em>Account Info</em> to immediately delete your stored GitHub token, and optionally revoke GlintGit inside your GitHub OAuth Apps settings.</li>
+        <li><strong>One-Tap Complete Local Erasure:</strong> Go to <em>Settings → Erase All Local Data &amp; Credentials (GDPR)</em> to permanently delete all local bookmarks, caches, preferences, and all tokens, API keys, and 2FA secrets stored on your device.</li>
+        <li><strong>Data Portability:</strong> Export or import non-secret bookmarks, release watches, and preferences in JSON format from <em>Settings</em>.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>GlintGit is a developer utility not directed to children under 13 (or the minimum digital consent age in your jurisdiction) and does not knowingly collect personal information from children.</p>
+    </div>
+
+    <div id="sec-zh-Hans" class="lang-section">
+      <div class="note">
+        <strong>非官方客户端声明：</strong> GlintGit 是独立的第三方 GitHub 客户端，与 GitHub, Inc. 无任何关联、未获其背书或赞助。本应用<strong>无任何开发者自建后台服务器</strong>、<strong>零广告</strong>、<strong>零第三方统计或商业埋点 SDK</strong>。
+      </div>
+      <h2>1. 开发者与联系方式</h2>
+      <p>如您有任何隐私疑问、GDPR/CCPA 权利请求或支持需求，请联系：<code>glintgit.support@gmail.com</code>，或前往 <a href="https://github.com/JIULEEE/GlintGit-Releases/issues">GitHub Issues</a> 反馈。</p>
+      <h2>2. 仅保存在您本机的数据</h2>
+      <ul>
+        <li><strong>敏感凭证：</strong>GitHub Token、可选 BYOK 翻译 API Key（OpenAI 兼容 / DeepL / LibreTranslate）、WebDAV 密码及 2FA TOTP 密钥均仅通过系统硬件级密钥库（<code>AssetStoreKit</code>）加密存储在本地，绝不上传至开发者。</li>
+        <li><strong>本地阅读数据：</strong>书签、版本订阅、浏览/搜索历史、离线缓存和外观设置均保存在本机应用沙箱中。</li>
+      </ul>
+      <h2>3. 由您主动发起的直连外部服务</h2>
+      <ul>
+        <li><strong>GitHub 官方直连：</strong>仓库浏览、登录授权、私有仓库与所有写操作均直连 GitHub 官方域名，由 GitHub, Inc. 按其隐私声明处理。</li>
+        <li><strong>翻译服务商直连：</strong>仅在您主动触发翻译时，将所选文本直连发送至您选择的翻译通道（MyMemory 官方免费公开接口，或您自配的 DeepL 官方 API / OpenAI 兼容接口 / LibreTranslate 自建端点）。</li>
+        <li><strong>用户自配可选端点：</strong>海外正式版默认不内置第三方镜像与第三方趋势爬虫；仅当您主动手动填写自定义 HTTPS 镜像源、自定义趋势 JSON 地址或 WebDAV 地址时，设备才会向您填写的地址发起请求（Token、私有仓库与写操作始终强制官方直连）。</li>
+      </ul>
+      <h2>4. 您的权利与一键彻底清除</h2>
+      <p>您随时可在「设置 → 清除全部本地数据与凭证（GDPR）」一键退出登录并彻底清除本机保存的全部书签、缓存、偏好设置及系统密钥库中的全部 Token、API Key 与 2FA 密钥。</p>
+    </div>
+
+    <div id="sec-zh-Hant" class="lang-section">
+      <div class="note">
+        <strong>非官方客戶端聲明：</strong> GlintGit 為獨立的第三方 GitHub 客戶端，與 GitHub, Inc. 無任何關聯、未經其背書或贊助。本應用<strong>無任何開發者自建後端伺服器</strong>、<strong>零廣告</strong>、<strong>零第三方統計或追蹤 SDK</strong>。
+      </div>
+      <h2>1. 開發者與聯絡方式</h2>
+      <p>如有任何隱私疑問或權利請求，請聯絡：<code>glintgit.support@gmail.com</code>，或至 <a href="https://github.com/JIULEEE/GlintGit-Releases/issues">GitHub Issues</a> 回報。</p>
+      <h2>2. 本機加密儲存與外部直連</h2>
+      <ul>
+        <li>全部 Token、自訂翻譯 API Key、WebDAV 密碼與 2FA 金鑰僅儲存在裝置系統硬體金鑰庫（<code>AssetStoreKit</code>）。</li>
+        <li>所有登入授權、私有倉庫與寫入操作均強制直連 GitHub 官方伺服器；翻譯請求僅直連您選擇的翻譯服務商。</li>
+        <li>海外正式版預設不內建任何第三方鏡像或爬蟲來源，僅支援您自行填寫可信的標準 HTTPS 端點。</li>
+      </ul>
+      <h2>3. 一鍵清除全部本機資料</h2>
+      <p>您隨時可於「設定 → 清除全部本機資料與憑證（GDPR）」一次移除本機全部書籤、快取、設定與金鑰庫憑證。</p>
+    </div>
+  </div>
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('.lang-section').forEach(function(el) { el.classList.remove('active'); });
+      document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
+      var target = document.getElementById('sec-' + lang);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    (function initLang() {
+      var nav = (navigator.language || 'en').toLowerCase();
+      var btns = document.querySelectorAll('.lang-btn');
+      if (nav.indexOf('zh-tw') === 0 || nav.indexOf('zh-hk') === 0 || nav.indexOf('zh-hant') === 0) {
+        setLang('zh-Hant', btns[2]);
+      } else if (nav.indexOf('zh') === 0) {
+        setLang('zh-Hans', btns[1]);
+      }
+    })();
+  </script>
+</body>
+</html>
